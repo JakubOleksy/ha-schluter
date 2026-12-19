@@ -3,4 +3,7 @@ aioresponses
 pytest
 pytest-cov
 pre-commit
-pytest-homeassistant-custom-component
+# Pins homeassistant==2026.10.4 (latest release of this package); requires Python 3.14.
+pytest-homeassistant-custom-component==0.13.375
+pip>=23.0
+ruff==0.15.8
