@@ -14,7 +14,7 @@ from .api import (
     InvalidUserPasswordError,
     SchluterApi,
 )
-import async_timeout
+import asyncio
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import CONF_PASSWORD, CONF_USERNAME, Platform
@@ -157,7 +157,7 @@ class SchluterDataUpdateCoordinator(DataUpdateCoordinator[dict[str, Any]]):
 
     async def _async_update_data(self) -> dict[str, Any]:
         try:
-            async with async_timeout.timeout(UPDATE_TIMEOUT):
+            async with asyncio.timeout(UPDATE_TIMEOUT):
                 await self._async_ensure_session()
 
                 expiration_timestamp = (
