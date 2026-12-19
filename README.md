@@ -28,7 +28,7 @@ This fork:
 
 ### Prerequisites
 
-- Use Home Assistant v2024.5.3 or above.
+- Use Home Assistant v2026.11.0 or above.
 - You need at least one configured [Schluter®-DITRA-HEAT-E-WiFi Thermostat](https://www.schluter.com/schluter-us/en_US/ditra-heat-wifi) in your home, and a working account at [https://schluterditraheat.com/](https://schluterditraheat.com/). The username and password you use to log in to that site are what you enter during integration setup.
 - The integration installs into the `custom_components/schluter/` folder.
 
